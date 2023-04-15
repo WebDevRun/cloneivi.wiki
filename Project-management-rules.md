@@ -53,6 +53,7 @@ Logo (папка)
 export { Logo } from './Logo.tsx'
 export { default as Sublogo } from './Sublogo.tsx'
 ```
+
 ### Паттерн написания самого компонента:
 
 Сначала вверху идут импорты. Далее interface-ы. Ниже создаем стрелочную функцию.
