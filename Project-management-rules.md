@@ -50,6 +50,8 @@ Logo (папка)
 
 Если есть вынужденные экспорты по дефорлту, то желательно к ним дописать as <Название>.
 
+Пример:
+
 ```ts
 export { Logo } from './Logo.tsx'
 export { default as Sublogo } from './Sublogo.tsx'
