@@ -63,6 +63,7 @@ export { default as Sublogo } from './Sublogo.tsx'
 
 ```tsx
 import { ReactNode } from 'react'
+import cn from 'classnames'
 
 import styles from './Logo.module.scss'
 
@@ -71,7 +72,10 @@ interface LogoProps{
 }
 
 export const Logo: FC<LogoProps> = ({ props }) => {
-  return null
+  return <div className={cn(
+    styles.style1,
+    { styles.style2: props !== undefined }
+  )}>{Some text}</div>
 }
 ```
 
