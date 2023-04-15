@@ -48,7 +48,7 @@ Logo (папка)
 
 Ничего кроме реэкспортов в данном файле не должно быть.
 
-Если есть вынужденные экспорты по дефорлту, то желательно к ним дописать as <Название компонента>.
+Если есть вынужденные экспорты по дефорлту, то желательно к ним дописать as <Название>.
 
 ```ts
 export { Logo } from './Logo.tsx'
@@ -64,7 +64,7 @@ export { default as Sublogo } from './Sublogo.tsx'
 Пример:
 
 ```tsx
-import { ReactNode } from 'react'
+import { FC, ReactNode } from 'react'
 import cn from 'classnames'
 
 import styles from './Logo.module.scss'
