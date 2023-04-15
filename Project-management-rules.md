@@ -40,6 +40,26 @@ Logo (папка)
 * Logo.test.tsx (файл)
 * Logo.stories.tsx (файл)
 
+### Стиль написания самого компонента <Название компонента>.tsx:
+
+Сначала вверху идут импорты. Далее interface-ы. Ниже создаем стрелочную функцию.
+
+Пример:
+
+```ts
+import { ReactNode } from 'react'
+
+import styles from './Logo.module.scss'
+
+interface LogoProps{
+  props: ReactNode
+}
+
+export const Logo: FC<LogoProps> = ({ props }) => {
+  return null
+}
+```
+
 ## Правила импортов
 
 Для импортирования стилей следует придерживаться следующего паттерна:
