@@ -44,13 +44,22 @@ Logo (папка)
 * Logo.test.tsx (файл)
 * Logo.stories.tsx (файл)
 
+### Паттерн написания index.ts компонента:
+
+Ничего кроме реэкспортов в данном файле не должно быть.
+Если есть вынужденные экспорты по дефорлту, то желательно к ним дописать as <Название компонента>.
+
+```ts
+export { Logo } from './Logo.tsx'
+export { default as Sublogo } from './Sublogo.tsx'
+```
 ### Паттерн написания самого компонента:
 
 Сначала вверху идут импорты. Далее interface-ы. Ниже создаем стрелочную функцию.
 
 Пример:
 
-```ts
+```tsx
 import { ReactNode } from 'react'
 
 import styles from './Logo.module.scss'
