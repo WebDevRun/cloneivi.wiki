@@ -50,4 +50,4 @@ import styles from '<Наименование файла компонента>.m
 
 * Название компонента: Logo.tsx
 * Название стилей для компонента: Logo.module.scss
-* Сам импорт: import style from './Logo.module.scss'
+* Сам импорт: import styles from './Logo.module.scss'
