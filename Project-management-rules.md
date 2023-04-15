@@ -98,7 +98,7 @@ $color2: red;
 .global {
   color: $color1;
 
-  &__title {
+  .title {
     color: $color2;
   }
 }
@@ -107,7 +107,7 @@ $color2: red;
   .global {
     color: $color2;
 
-    &__title {
+    .title {
       color: $color1;
     }
   }
