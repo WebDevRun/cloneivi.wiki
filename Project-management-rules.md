@@ -59,6 +59,8 @@ export { default as Sublogo } from './Sublogo.tsx'
 
 Сначала вверху идут импорты. Далее interface-ы. Ниже создаем стрелочную функцию.
 
+Библиотеку classnames импортируем как **cn**.
+
 Пример:
 
 ```tsx
