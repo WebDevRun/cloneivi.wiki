@@ -15,7 +15,11 @@
 * test: (добавление недостающих тестов, рефакторинг тестов; без изменения производственного кода)
 * chore: (обновление рутинных задач и т. д.; без изменения производственного кода).
 
-Пример: git commit -m 'feat: open layout when hover on link'
+Пример:
+
+```ts
+git commit -m 'feat: open layout when hover on link'
+```
 
 ## Правила ведения файлов компонента
 
@@ -59,15 +63,3 @@ export const Logo: FC<LogoProps> = ({ props }) => {
   return null
 }
 ```
-
-## Правила импортов
-
-Для импортирования стилей следует придерживаться следующего паттерна:
-
-import styles from '<Наименование файла компонента>.module.scss'
-
-Пример:
-
-* Название компонента: Logo.tsx
-* Название стилей для компонента: Logo.module.scss
-* Сам импорт: import styles from './Logo.module.scss'
