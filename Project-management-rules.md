@@ -68,23 +68,28 @@ export const Logo: FC<LogoProps> = ({ props }) => {
 
 Сначала вверху описываем стили для самого большого размера. Потом создаем медиа запросы, где уже описываем изменения.
 
+Если есть одинаковые значения, то выносите их в переменные.
+
 Пример:
 
 ```scss
+$color1: white;
+$color2: red;
+
 .global {
-  color: white;
+  color: $color1;
 
   &__title {
-    color: red;
+    color: $color2;
   }
 }
 
 @media(max-width: 1000px) {
   .global {
-    color: red;
+    color: $color2;
 
     &__title {
-      color: white;
+      color: $color1;
     }
   }
 }
