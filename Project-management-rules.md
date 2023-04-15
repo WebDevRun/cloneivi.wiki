@@ -44,7 +44,7 @@ Logo (папка)
 * Logo.test.tsx (файл)
 * Logo.stories.tsx (файл)
 
-### Паттерн написания index.ts компонента:
+### Паттерн написания index.ts компонента
 
 Ничего кроме реэкспортов в данном файле не должно быть.
 
@@ -55,7 +55,7 @@ export { Logo } from './Logo.tsx'
 export { default as Sublogo } from './Sublogo.tsx'
 ```
 
-### Паттерн написания самого компонента:
+### Паттерн написания самого компонента
 
 Сначала вверху идут импорты. Далее interface-ы. Ниже создаем стрелочную функцию.
 
@@ -75,7 +75,7 @@ export const Logo: FC<LogoProps> = ({ props }) => {
 }
 ```
 
-### Паттерн написания стилей для компонента:
+### Паттерн написания стилей для компонента
 
 Сначала вверху описываем стили для самого большого размера. Потом создаем медиа запросы, где уже описываем изменения.
 
@@ -104,4 +104,33 @@ $color2: red;
     }
   }
 }
+```
+
+### Паттерн написания тестов для компонента:
+
+Сначала сверху идут импорты. Далее идет describe.
+
+В describe название следующее: '<Название компонента> tests'.
+
+В describe могут быть другие describe-ы.
+
+Пример:
+
+```tsx
+import { render, screen } from '@testing-library/react'
+
+import { Logo } from './Logo'
+
+describe('Logo tests', () => {
+  it('should render', () => {
+    render(<Logo />)
+    const textElement = screen.getByText(/clone ivi/i)
+    expect(textElement).toBeInTheDocument()
+  })
+
+  describe('function tests', () => {
+    it('should some 1', () => {})
+    it('should some 2', () => {})
+  })
+})
 ```
