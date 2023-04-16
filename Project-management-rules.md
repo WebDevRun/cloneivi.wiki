@@ -71,7 +71,7 @@ import cn from 'classnames'
 
 import styles from './Logo.module.scss'
 
-interface LogoProps{
+export interface LogoProps{
   props: ReactNode
 }
 
